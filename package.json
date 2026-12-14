@@ -10,16 +10,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YOUR_USERNAME/dual-db-backend-api.git"
+    "url": "git+https://github.com/Mohammed-Rabeeh-KT/dual-db-backend-api.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/dual-db-backend-api/issues"
+    "url": "https://github.com/Mohammed-Rabeeh-KT/dual-db-backend-api/issues"
   },
-  "homepage": "https://github.com/YOUR_USERNAME/dual-db-backend-api#readme",
+  "homepage": "https://github.com/Mohammed-Rabeeh-KT/dual-db-backend-api#readme",
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
